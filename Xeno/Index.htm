@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Xeno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIGNUP -->
+<div id="loginBox">
+  <h2>Create your account</h2>
+  <input id="usernameInput" placeholder="Choose username">
+  <button onclick="setUsername()">Sign Up</button>
+</div>
+
+<!-- APP -->
+<div class="container" id="app" style="display:none;">
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <h2>Echo</h2>
+    <div id="profile"></div>
+  </div>
+
+  <!-- POST BOX -->
+  <div class="post-box">
+    <textarea id="postInput"></textarea>
+
+<input type="file" id="fileInput" accept="image/*,video/*">
+<label for="fileInput">📎 Add Media</label>
+
+<div id="preview"></div>
+<button id="postBtn">Post</button>
+
+<div id="feed"></div>
+
+  <!-- FEED -->
+  <div id="feed"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

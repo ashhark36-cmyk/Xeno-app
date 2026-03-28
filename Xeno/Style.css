@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #000;
+  color: white;
+}
+
+/* SIGNUP */
+#loginBox {
+  text-align: center;
+  margin-top: 120px;
+}
+
+#loginBox input {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  width: 200px;
+}
+
+#loginBox button {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #1d9bf0;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* APP */
+.container {
+  width: 500px;
+  margin: auto;
+  border-left: 1px solid #222;
+  border-right: 1px solid #222;
+  min-height: 100vh;
+}
+
+/* TOP BAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #222;
+}
+
+#profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #1d9bf0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* POST BOX */
+.post-box {
+  padding: 10px;
+  border-bottom: 1px solid #222;
+}
+
+textarea {
+  width: 100%;
+  background: black;
+  color: white;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  background: #1d9bf0;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+/* POSTS */
+.post {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  border-bottom: 1px solid #222;
+}
+
+.post:hover {
+  background: #111;
+}
+
+.post-content {
+  flex: 1;
+}
+
+.username {
+  font-weight: bold;
+}
+
+.upload-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #222;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+#fileInput {
+  display: none;
+}
+
+#preview img,
+#preview video {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.post-box.dragover {
+  background: #111;
+  border: 1px dashed #1d9bf0;
+}
